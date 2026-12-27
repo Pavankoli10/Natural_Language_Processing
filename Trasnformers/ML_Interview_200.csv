@@ -1,0 +1,201 @@
+question,candidate_answer,follow_up_question,split
+What is Machine Learning?,Machine Learning allows computers to learn patterns from data.,What are the different types of Machine Learning?,train
+What is Machine Learning?,It is a way for a program to learn patterns from examples rather than fixed rules.,What are the different types of Machine Learning?,train
+What is Machine Learning?,Machine Learning helps predict future outcomes using historical data.,Can you explain a real-world prediction problem?,train
+What is Machine Learning?,A model uses past observations to predict what might happen next.,Can you explain a real-world prediction problem?,train
+What is Machine Learning?,I trained a model to predict monthly charging sessions at a station.,What would be the input features and the target in your example?,train
+What is Machine Learning?,I used historical charging data to predict how many sessions a station would get next month.,What would be the input features and the target in your example?,train
+What is Machine Learning?,I think every machine learning algorithm needs labeled examples.,How can a model learn useful patterns without labels?,train
+What is Machine Learning?,Without a target column there is nothing for a model to learn.,How can a model learn useful patterns without labels?,train
+What is Machine Learning?,The goal is to learn a pattern that works on new data.,How would you test whether your model generalizes to new examples?,train
+What is Machine Learning?,I would call it learning only if the model works on examples it has never seen.,How would you test whether your model generalizes to new examples?,train
+What is Machine Learning?,An agent can learn by taking actions and receiving rewards.,What feedback does the agent receive after choosing an action?,train
+What is Machine Learning?,I have read about models that improve through trial and error in an environment.,What feedback does the agent receive after choosing an action?,train
+What is Machine Learning?,It learns from older data and uses those patterns for new predictions. I assume the patterns stay stable.,What happens when the patterns in future data change?,train
+What is Machine Learning?,We train on last year's records because we expect the same behavior next year.,What happens when the patterns in future data change?,train
+What is Machine Learning?,I would use machine learning whenever I want to automate a decision.,When would you prefer a simple rule over a learned model?,train
+What is Machine Learning?,I think we should replace all fixed decision rules with models trained on examples.,When would you prefer a simple rule over a learned model?,train
+What is Linear Regression?,It is a supervised learning algorithm used to predict continuous values.,What are the assumptions of Linear Regression?,train
+What is Linear Regression?,It predicts a numeric target as a linear combination of the input features.,What are the assumptions of Linear Regression?,train
+What is Linear Regression?,It finds the best fit line by minimizing squared errors.,Why do we square the errors?,train
+What is Linear Regression?,Ordinary least squares chooses coefficients that minimize the sum of squared residuals.,Why do we square the errors?,train
+What is Linear Regression?,The model learns one coefficient for each feature.,How would you interpret one coefficient while keeping other features fixed?,train
+What is Linear Regression?,In a house price model I got separate coefficients for area and age.,How would you interpret one coefficient while keeping other features fixed?,train
+What is Linear Regression?,I noticed that one unusually expensive house changed the slope a lot.,Why could a single extreme observation change the fitted line?,train
+What is Linear Regression?,My regression line moved when I added a point far from the rest of the data.,Why could a single extreme observation change the fitted line?,train
+What is Linear Regression?,I would check whether the relationship between the input and target is linear.,How would you check for a nonlinear pattern in the residuals?,train
+What is Linear Regression?,I plotted the data because a straight line might miss a curved relationship.,How would you check for a nonlinear pattern in the residuals?,train
+What is Linear Regression?,Two of my input columns contain almost the same information.,What happens to the coefficients when two features are highly correlated?,train
+What is Linear Regression?,My model uses area in square feet and the same area in square meters.,What happens to the coefficients when two features are highly correlated?,train
+What is Linear Regression?,I evaluate the model using R2 and I think it is always between zero and one.,What does a negative R2 score on the test set mean?,train
+What is Linear Regression?,I expected a positive R2 but got a negative value on unseen data.,What does a negative R2 score on the test set mean?,train
+What is Linear Regression?,The prediction is a weighted sum of features plus a constant.,What does the intercept mean when all input features are zero?,train
+What is Linear Regression?,The equation includes a bias term in addition to the feature weights.,What does the intercept mean when all input features are zero?,train
+What is overfitting?,The model performs well on training data but poorly on unseen data.,How can you prevent overfitting?,train
+What is overfitting?,A large gap between training and validation performance can be a sign of overfitting.,How can you prevent overfitting?,train
+What is overfitting?,The model learns noise along with actual patterns.,How does regularization help reduce overfitting?,train
+What is overfitting?,The model fits random noise and gives too much importance to small changes in the training set.,How does regularization help reduce overfitting?,train
+What is overfitting?,My training loss keeps falling after my validation loss starts increasing.,How would you choose the epoch at which to stop training?,train
+What is overfitting?,"I saw the lowest validation loss early in training, but I kept training for many more epochs.",How would you choose the epoch at which to stop training?,train
+What is overfitting?,My decision tree grows until nearly every leaf contains one example.,How would limiting the depth of a tree affect overfitting?,train
+What is overfitting?,An unrestricted tree can memorize individual training observations.,How would limiting the depth of a tree affect overfitting?,train
+What is overfitting?,The same users appear many times in both my training and test data.,Why might a random split hide overfitting to individual users?,train
+What is overfitting?,My model may have memorized customers because their records are present in both sets.,Why might a random split hide overfitting to individual users?,train
+What is overfitting?,I think a low score on both training and test data means overfitting.,How would you distinguish overfitting from underfitting using both scores?,train
+What is overfitting?,"My model does badly even on the training examples, so I called it overfitting.",How would you distinguish overfitting from underfitting using both scores?,train
+What is overfitting?,"My dataset is tiny, so I doubled it by copying every training example.",Why might adding more copies of the same examples fail to help?,train
+What is overfitting?,I tried to prevent memorization by repeating each record several times.,Why might adding more copies of the same examples fail to help?,train
+What is overfitting?,My image model learned the background instead of the object.,How would you check whether the model relies on a shortcut?,train
+What is overfitting?,The classifier seems to use the camera watermark to identify each class.,How would you check whether the model relies on a shortcut?,train
+Why did you choose Random Forest?,Random Forest gave better R2 score than Linear Regression.,How did you verify that your model was not overfitting?,train
+Why did you choose Random Forest?,I chose it because its training R2 was higher than the linear model.,How did you verify that your model was not overfitting?,train
+Why did you choose Random Forest?,Random Forest combines multiple decision trees.,How are predictions from multiple trees combined?,train
+Why did you choose Random Forest?,I wanted a model that uses the predictions of a group of trees.,How are predictions from multiple trees combined?,train
+Why did you choose Random Forest?,The relationship between charging demand and the number of chargers was nonlinear.,How can a tree learn a nonlinear relationship between features and demand?,train
+Why did you choose Random Forest?,My linear model missed a threshold effect in the charging data.,How can a tree learn a nonlinear relationship between features and demand?,train
+Why did you choose Random Forest?,I wanted the trees to use different subsets of features at each split.,How does random feature selection reduce correlation between trees?,train
+Why did you choose Random Forest?,A forest introduces randomness by considering only some features for a split.,How does random feature selection reduce correlation between trees?,train
+Why did you choose Random Forest?,The trees can train on different bootstrap samples of my records.,What does sampling with replacement mean in a bootstrap sample?,train
+Why did you choose Random Forest?,I liked that each tree can see a different sample of rows drawn with replacement.,What does sampling with replacement mean in a bootstrap sample?,train
+Why did you choose Random Forest?,I wanted an internal performance estimate from rows left out of each bootstrap sample.,How would you use out-of-bag samples to estimate performance?,train
+Why did you choose Random Forest?,I chose it because the implementation supports out-of-bag scoring.,How would you use out-of-bag samples to estimate performance?,train
+Why did you choose Random Forest?,I needed a ranking of the most influential variables in the demand model.,How can correlated features affect feature importance scores?,train
+Why did you choose Random Forest?,I wanted to report feature importance to my project team.,How can correlated features affect feature importance scores?,train
+Why did you choose Random Forest?,I expected it to predict future growth far beyond the demand values in the training set.,Why might a forest struggle to predict demand above the largest training value?,train
+Why did you choose Random Forest?,I assumed that a forest could extrapolate a rising trend to much larger future values.,Why might a forest struggle to predict demand above the largest training value?,train
+How does a Decision Tree work?,It splits data based on feature values.,How does it select the best feature for splitting?,train
+How does a Decision Tree work?,It asks a series of questions about input features and sends each record down a branch.,How does it select the best feature for splitting?,train
+How does a Decision Tree work?,It uses entropy and information gain for classification.,What is the difference between entropy and Gini impurity?,train
+How does a Decision Tree work?,I used an entropy criterion to measure how mixed the classes are.,What is the difference between entropy and Gini impurity?,train
+How does a Decision Tree work?,I used a regression tree to predict a continuous target with squared error.,How would you calculate the prediction at a leaf in a regression tree using squared error?,train
+How does a Decision Tree work?,My tree predicts a numeric price at each leaf and minimizes squared error.,How would you calculate the prediction at a leaf in a regression tree using squared error?,train
+How does a Decision Tree work?,I keep splitting until every leaf has only one class.,Why can a tree with pure training leaves still perform poorly on new data?,train
+How does a Decision Tree work?,I thought perfectly pure leaves would guarantee the highest test accuracy.,Why can a tree with pure training leaves still perform poorly on new data?,train
+How does a Decision Tree work?,I remove branches that add little value after fitting a large tree.,How does pruning change a tree after it has been trained?,train
+How does a Decision Tree work?,I train a deep tree and then prune it to reduce complexity.,How does pruning change a tree after it has been trained?,train
+How does a Decision Tree work?,A node can split customers into two groups based on an age threshold.,How would you choose a threshold for a continuous feature like age?,train
+How does a Decision Tree work?,For numeric features the model compares each value with a cutoff.,How would you choose a threshold for a continuous feature like age?,train
+How does a Decision Tree work?,I limit the number of levels so my model does not grow too complex.,How do minimum leaf size and maximum depth control different parts of a tree?,train
+How does a Decision Tree work?,I tune the minimum number of samples allowed in each leaf.,How do minimum leaf size and maximum depth control different parts of a tree?,train
+How does a Decision Tree work?,The algorithm makes the best local split at each step.,How could a small change in the training data lead to a different tree?,train
+How does a Decision Tree work?,I understand it as a greedy process that picks one split at a time.,How could a small change in the training data lead to a different tree?,train
+Why do we perform feature scaling?,It brings numerical features to comparable scales.,What is the difference between normalization and standardization?,train
+Why do we perform feature scaling?,I want columns measured in different units to have similar ranges.,What is the difference between normalization and standardization?,train
+Why do we perform feature scaling?,Distance-based algorithms are sensitive to feature magnitudes.,Why is feature scaling generally unnecessary for Random Forest?,train
+Why do we perform feature scaling?,Features with large values can dominate a distance calculation.,Why is feature scaling generally unnecessary for Random Forest?,train
+Why do we perform feature scaling?,I calculate the mean and standard deviation on the complete dataset before splitting it.,How can fitting a scaler before the train-test split leak information?,train
+Why do we perform feature scaling?,I fit the scaler to all rows and then create training and test sets.,How can fitting a scaler before the train-test split leak information?,train
+Why do we perform feature scaling?,I fit a separate scaler on the test data so it also has zero mean.,Why should the test set use the scaler fitted on the training data?,train
+Why do we perform feature scaling?,I calculate new scaling parameters for each incoming batch instead of reusing the training values.,Why should the test set use the scaler fitted on the training data?,train
+Why do we perform feature scaling?,I use the minimum and maximum to put most values between zero and one.,How would a single outlier affect min-max scaling?,train
+Why do we perform feature scaling?,I prefer min-max scaling even for columns with extreme values.,How would a single outlier affect min-max scaling?,train
+Why do we perform feature scaling?,I find that training with gradient descent is easier when my inputs are on similar scales.,How does feature scaling affect the speed of gradient descent?,train
+Why do we perform feature scaling?,I standardize features because the optimizer takes too long to converge.,How does feature scaling affect the speed of gradient descent?,train
+Why do we perform feature scaling?,My nearest neighbor model uses both age and income to calculate distance.,How could changing income from rupees to thousands of rupees change the nearest neighbors?,train
+Why do we perform feature scaling?,I normalize income and age before fitting a KNN classifier.,How could changing income from rupees to thousands of rupees change the nearest neighbors?,train
+Why do we perform feature scaling?,I standardize the columns before using L1 or L2 regularization.,Why does feature scale matter when you apply a penalty to the coefficients?,train
+Why do we perform feature scaling?,I want a fair comparison between coefficients when I apply a regularization penalty.,Why does feature scale matter when you apply a penalty to the coefficients?,train
+How do you evaluate a classification model?,I use accuracy to evaluate the model.,Is accuracy reliable for an imbalanced dataset?,train
+How do you evaluate a classification model?,I count how many predictions are correct and divide by the total number of predictions.,Is accuracy reliable for an imbalanced dataset?,train
+How do you evaluate a classification model?,"I use precision, recall and F1 score.",When would you prefer recall over precision?,train
+How do you evaluate a classification model?,I compare precision and recall to understand different kinds of mistakes.,When would you prefer recall over precision?,train
+How do you evaluate a classification model?,I tune the probability threshold before choosing the final model.,What happens to recall if you lower the classification threshold on a fixed set of scores?,train
+How do you evaluate a classification model?,"My classifier gives probabilities, so I compare different decision thresholds.",What happens to recall if you lower the classification threshold on a fixed set of scores?,train
+How do you evaluate a classification model?,I start with a confusion matrix to see which classes get mixed up.,Which cell in the confusion matrix represents a false negative?,train
+How do you evaluate a classification model?,I look at the four counts in the binary confusion matrix.,Which cell in the confusion matrix represents a false negative?,train
+How do you evaluate a classification model?,"My positive class is rare, so I compare the precision-recall curves.",Why can a precision-recall curve help when positive cases are rare?,train
+How do you evaluate a classification model?,I use average precision for a dataset with very few positive examples.,Why can a precision-recall curve help when positive cases are rare?,train
+How do you evaluate a classification model?,I want predicted probabilities to match how often the event actually happens.,How would you check whether the predicted probabilities are well calibrated?,train
+How do you evaluate a classification model?,I care about whether a predicted probability of 0.8 means the event happens about 80 percent of the time.,How would you check whether the predicted probabilities are well calibrated?,train
+How do you evaluate a classification model?,I calculate a separate F1 score for each class and then take an average.,How do macro F1 and weighted F1 treat small classes differently?,train
+How do you evaluate a classification model?,I use macro F1 because each class should have the same importance.,How do macro F1 and weighted F1 treat small classes differently?,train
+How do you evaluate a classification model?,I evaluate the model on records collected after the training period.,How would you measure performance on a new time period?,train
+How do you evaluate a classification model?,I keep the most recent month aside because the data changes over time.,How would you measure performance on a new time period?,train
+How do you handle missing values?,I replace missing numerical values with the mean.,What happens if the feature contains extreme outliers?,train
+How do you handle missing values?,I fill empty numeric cells with the average of the observed values.,What happens if the feature contains extreme outliers?,train
+How do you handle missing values?,I use median imputation.,Why is the median more robust to outliers than the mean?,train
+How do you handle missing values?,For a skewed price column I fill missing entries with the median.,Why is the median more robust to outliers than the mean?,train
+How do you handle missing values?,I delete every row that contains a missing value.,When could dropping incomplete rows introduce bias?,train
+How do you handle missing values?,I remove incomplete records if only a small percentage of the dataset is missing.,When could dropping incomplete rows introduce bias?,train
+How do you handle missing values?,For categorical columns I fill missing entries with the mode.,How would you distinguish a missing category from the most frequent category?,train
+How do you handle missing values?,I use the most common label to replace unknown categories.,How would you distinguish a missing category from the most frequent category?,train
+How do you handle missing values?,I calculate the fill value on the entire dataset before I split it.,Why should imputation values be calculated using only training rows?,train
+How do you handle missing values?,My imputation step uses all available rows including the validation set.,Why should imputation values be calculated using only training rows?,train
+How do you handle missing values?,I add a binary feature that marks which entries were missing before imputation.,How could you test whether the fact that a value is missing helps predict the target?,train
+How do you handle missing values?,I keep a missing value indicator alongside the filled column.,How could you test whether the fact that a value is missing helps predict the target?,train
+How do you handle missing values?,I replace a missing value with the median for the same city.,What would you do if a group had no observed values for that feature?,train
+How do you handle missing values?,I compute a separate average for each customer group before filling gaps.,What would you do if a group had no observed values for that feature?,train
+How do you handle missing values?,I use the next available observation to fill gaps in my time series.,Why can using a future observation to fill a missing value cause leakage?,train
+How do you handle missing values?,I fill gaps in monthly demand using values from both earlier and later months.,Why can using a future observation to fill a missing value cause leakage?,train
+What is clustering?,Clustering groups similar data points together.,How is clustering different from classification?,train
+What is clustering?,It is an unsupervised method for finding groups of similar observations.,How is clustering different from classification?,train
+What is clustering?,I have used DBSCAN for location-based clustering.,What are epsilon and min_samples in DBSCAN?,train
+What is clustering?,I used DBSCAN to find dense groups of charging stations.,What are epsilon and min_samples in DBSCAN?,train
+What is clustering?,I used K-Means and specified the number of groups before fitting it.,How would you decide the number of clusters for K-Means?,train
+What is clustering?,I need to provide K before running the clustering algorithm.,How would you decide the number of clusters for K-Means?,train
+What is clustering?,K-Means begins with initial centroids and updates them repeatedly.,Why can K-Means give different results when you run it twice?,train
+What is clustering?,I got a different set of clusters when I changed the random seed.,Why can K-Means give different results when you run it twice?,train
+What is clustering?,I grouped charging stations using geographic coordinates.,Why does the choice of distance metric matter for latitude and longitude?,train
+What is clustering?,I used raw latitude and longitude to measure the distance between locations.,Why does the choice of distance metric matter for latitude and longitude?,train
+What is clustering?,I evaluated my clusters with the silhouette score.,How does a silhouette score compare points within and between clusters?,train
+What is clustering?,I checked how close each point was to its own cluster compared with nearby clusters.,How does a silhouette score compare points within and between clusters?,train
+What is clustering?,DBSCAN left a few of my records outside all clusters.,How would you interpret a point labeled as noise by DBSCAN?,train
+What is clustering?,I saw a cluster label of minus one on some isolated stations.,How would you interpret a point labeled as noise by DBSCAN?,train
+What is clustering?,I grouped customers to design different campaigns for different segments.,How would you check whether a cluster is useful for a business decision?,train
+What is clustering?,I clustered locations to decide where to add charging infrastructure.,How would you check whether a cluster is useful for a business decision?,train
+What is cross validation?,It evaluates model performance using multiple data splits.,How does K-Fold cross validation work?,train
+What is cross validation?,I train and evaluate the model several times using different subsets of the data.,How does K-Fold cross validation work?,train
+What is cross validation?,I use cross validation for hyperparameter tuning.,Why do we still need a separate test dataset?,train
+What is cross validation?,I compare parameter combinations and choose the one with the best average validation score.,Why do we still need a separate test dataset?,train
+What is cross validation?,"One customer has several records, so I use a group split.",Why should all records from one customer stay in the same fold?,train
+What is cross validation?,I keep users separate across folds to evaluate performance on new users.,Why should all records from one customer stay in the same fold?,train
+What is cross validation?,I use random folds to evaluate a model that predicts next month from previous months.,Why could random folds give an unrealistic score for a forecasting problem?,train
+What is cross validation?,I shuffle all monthly observations before validating my demand forecast.,Why could random folds give an unrealistic score for a forecasting problem?,train
+What is cross validation?,I use stratified folds when one class is much smaller than the other.,What does stratification preserve in each fold?,train
+What is cross validation?,I try to keep the class proportions similar in every validation split.,What does stratification preserve in each fold?,train
+What is cross validation?,I report the mean and standard deviation of the validation scores.,What would a large variation in scores across folds tell you?,train
+What is cross validation?,My average score is good but the individual fold scores are very different.,What would a large variation in scores across folds tell you?,train
+What is cross validation?,I standardized all the features once before running cross validation.,Why should preprocessing be fitted separately inside each training fold?,train
+What is cross validation?,I fit my imputer on the entire dataset and then evaluate the model on folds.,Why should preprocessing be fitted separately inside each training fold?,train
+What is cross validation?,I divide the data into K parts and rotate which part is used for validation.,How often does each example appear in validation during one complete K-Fold run?,train
+What is cross validation?,I train on all but one fold and evaluate on the fold that I held back.,How often does each example appear in validation during one complete K-Fold run?,train
+What is Machine Learning?,A system learns patterns from examples. I have mostly used it with data that has labels.,What are the different types of Machine Learning?,validation
+What is Machine Learning?,In my project we used past station data to predict the number of charging sessions next month.,What would be the input features and the target in your example?,validation
+What is Machine Learning?,I thought a model could only learn if every example had a target label.,How can a model learn useful patterns without labels?,validation
+What is Machine Learning?,A model has learned something useful if it can make good predictions on new observations.,How would you test whether your model generalizes to new examples?,validation
+What is Linear Regression?,We fit a line by choosing the coefficients with the smallest sum of squared errors.,Why do we square the errors?,validation
+What is Linear Regression?,My house price model uses area and age. It gives a coefficient for each.,How would you interpret one coefficient while keeping other features fixed?,validation
+What is Linear Regression?,I am worried that my features have a curved relationship with the target.,How would you check for a nonlinear pattern in the residuals?,validation
+What is Linear Regression?,My training R2 was good but the test set gave a negative R2 score.,What does a negative R2 score on the test set mean?,validation
+What is overfitting?,My model works well on training examples but it does badly on validation data.,How can you prevent overfitting?,validation
+What is overfitting?,After a few epochs the validation loss increases while the training loss still falls.,How would you choose the epoch at which to stop training?,validation
+What is overfitting?,My tree has almost one leaf for every example and gets a perfect training score.,How would limiting the depth of a tree affect overfitting?,validation
+What is overfitting?,I think my model is overfitting because both the training score and the validation score are low.,How would you distinguish overfitting from underfitting using both scores?,validation
+Why did you choose Random Forest?,I wanted predictions from many trees together instead of a single tree.,How are predictions from multiple trees combined?,validation
+Why did you choose Random Forest?,My charging data had a nonlinear pattern. Demand changed after a threshold in the number of chargers.,How can a tree learn a nonlinear relationship between features and demand?,validation
+Why did you choose Random Forest?,Each tree can consider a random subset of the available features when it makes a split.,How does random feature selection reduce correlation between trees?,validation
+Why did you choose Random Forest?,We used bootstrapping so each tree was trained on a sample of the original records.,What does sampling with replacement mean in a bootstrap sample?,validation
+How does a Decision Tree work?,I choose a split by measuring the reduction in entropy after it divides the classes.,What is the difference between entropy and Gini impurity?,validation
+How does a Decision Tree work?,"My target is a price, so I trained a tree using squared error for regression.",How would you calculate the prediction at a leaf in a regression tree using squared error?,validation
+How does a Decision Tree work?,I grow the tree until every training leaf is pure. That should work best on new data.,Why can a tree with pure training leaves still perform poorly on new data?,validation
+How does a Decision Tree work?,A decision node could ask if the age is above a particular value.,How would you choose a threshold for a continuous feature like age?,validation
+Why do we perform feature scaling?,One feature had much larger values than the other features and I wanted similar scales.,What is the difference between normalization and standardization?,validation
+Why do we perform feature scaling?,First I standardize the entire dataset using its mean and standard deviation and then split the rows.,How can fitting a scaler before the train-test split leak information?,validation
+Why do we perform feature scaling?,I want to use the minimum and maximum to scale a feature that has a very large outlier.,How would a single outlier affect min-max scaling?,validation
+Why do we perform feature scaling?,"I use KNN with age and salary as features, so the units affect which records are close.",How could changing income from rupees to thousands of rupees change the nearest neighbors?,validation
+How do you evaluate a classification model?,I report the percentage of correct predictions as the accuracy of the classifier.,Is accuracy reliable for an imbalanced dataset?,validation
+How do you evaluate a classification model?,I compare how many positive examples I detect at different probability thresholds.,What happens to recall if you lower the classification threshold on a fixed set of scores?,validation
+How do you evaluate a classification model?,I inspect the confusion matrix to understand how many examples of each class the model gets wrong.,Which cell in the confusion matrix represents a false negative?,validation
+How do you evaluate a classification model?,I report the average of the F1 scores across classes even when a class is very small.,How do macro F1 and weighted F1 treat small classes differently?,validation
+How do you handle missing values?,For a numeric column I use the mean of the values that are present.,What happens if the feature contains extreme outliers?,validation
+How do you handle missing values?,"Prices have a few extreme values, so I replace the missing prices with the median.",Why is the median more robust to outliers than the mean?,validation
+How do you handle missing values?,I remove rows with missing values because only a few examples are incomplete.,When could dropping incomplete rows introduce bias?,validation
+How do you handle missing values?,I create an extra column that is one for missing entries and zero for the rest.,How could you test whether the fact that a value is missing helps predict the target?,validation
+What is clustering?,It finds similar records in the data and groups them without using class labels.,How is clustering different from classification?,validation
+What is clustering?,My project used DBSCAN to find clusters of stations using their locations.,What are epsilon and min_samples in DBSCAN?,validation
+What is clustering?,"I use K-Means, so I first have to choose how many groups to form.",How would you decide the number of clusters for K-Means?,validation
+What is clustering?,I use the GPS coordinates of each station to calculate the distance between locations.,Why does the choice of distance metric matter for latitude and longitude?,validation
+What is cross validation?,I select the best model parameters using the average score across folds.,Why do we still need a separate test dataset?,validation
+What is cross validation?,I put all the records of a customer in one group when I choose my validation folds.,Why should all records from one customer stay in the same fold?,validation
+What is cross validation?,I predict future demand from past records and randomly split the months into folds.,Why could random folds give an unrealistic score for a forecasting problem?,validation
+What is cross validation?,I see big differences between the scores of the folds even though the mean score is high.,What would a large variation in scores across folds tell you?,validation
